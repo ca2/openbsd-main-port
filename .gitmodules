@@ -12,7 +12,7 @@
 	branch = main
 [submodule "imaging"]
 	path = imaging
-	url = ../port-imaging
+	url = ../../cpp-port/port-imaging
 	branch = main
 [submodule "audio"]
 	path = audio
