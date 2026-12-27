@@ -14,3 +14,19 @@
 	path = imaging
 	url = ../port-imaging
 	branch = main
+[submodule "audio"]
+	path = audio
+	url = ../port-audio
+	branch = main
+[submodule "multimedia"]
+	path = multimedia
+	url = ../../cpp-port/port-multimedia
+	branch = main
+[submodule "graphics"]
+	path = graphics
+	url = ../../cpp-port/openbsd-port-graphics
+	branch = main
+[submodule "graphics3d"]
+	path = graphics3d
+	url = ../../cpp-port/openbsd-port-graphics3d
+	branch = main
